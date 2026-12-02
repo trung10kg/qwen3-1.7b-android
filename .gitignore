@@ -1,0 +1,20 @@
+# Model weights: publish via GitHub Releases, not git
+models/
+*.gguf
+!eval/imatrix_vi_en.gguf
+eval/kld_base_f16.bin
+
+# Prebuilt llama.cpp binaries (download from llama.cpp releases)
+tools/
+
+# Downloadable eval/calibration sources
+eval/data/viwiki/
+eval/data/wikitext-2-raw/
+eval/data/wikitext-2-raw-v1.zip
+eval/data/hellaswag_val_full.txt
+
+# Internal reports (contain device identifiers)
+*.docx
+
+__pycache__/
+*.apk

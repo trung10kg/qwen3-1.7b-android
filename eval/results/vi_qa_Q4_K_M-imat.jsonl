@@ -1,0 +1,40 @@
+{"id": 1, "cat": "kien_thuc", "q": "Thủ đô của Việt Nam là thành phố nào?", "type": "text", "answers": ["hà nội", "hanoi"], "response": "Thủ đô của Việt Nam là thành phố Hồ Chí Minh.", "correct": false, "sec": 0.7}
+{"id": 2, "cat": "kien_thuc", "q": "Hành tinh lớn nhất trong Hệ Mặt Trời là hành tinh nào?", "type": "text", "answers": ["sao mộc", "mộc tinh", "jupiter"], "response": "Hành tinh lớn nhất trong Hệ Mặt Trời là Trái Đất.", "correct": false, "sec": 0.77}
+{"id": 3, "cat": "kien_thuc", "q": "Ở áp suất khí quyển tiêu chuẩn, nước sôi ở bao nhiêu độ C?", "type": "number", "answers": ["100"], "response": "100 độ C.", "correct": true, "sec": 0.37}
+{"id": 4, "cat": "kien_thuc", "q": "Công thức hóa học của nước là gì?", "type": "text", "answers": ["h2o", "h₂o"], "response": "H2O", "correct": true, "sec": 0.22}
+{"id": 5, "cat": "kien_thuc", "q": "Ai là tác giả của Truyện Kiều?", "type": "text", "answers": ["nguyễn du"], "response": "Nguyễn Du", "correct": true, "sec": 0.28}
+{"id": 6, "cat": "kien_thuc", "q": "Thủ đô của Nhật Bản là thành phố nào?", "type": "text", "answers": ["tokyo", "tô-ki-ô", "đông kinh"], "response": "Thủ đô của Nhật Bản là Tokyo.", "correct": true, "sec": 0.44}
+{"id": 7, "cat": "kien_thuc", "q": "Đỉnh núi cao nhất Việt Nam tên là gì?", "type": "text", "answers": ["fansipan", "phan xi păng", "phan-xi-păng", "fan si pan", "phan si păng"], "response": "Đỉnh núi cao nhất Việt Nam là núi Phan Dom.", "correct": false, "sec": 0.7}
+{"id": 8, "cat": "kien_thuc", "q": "Châu lục nào có diện tích lớn nhất thế giới?", "type": "text", "answers": ["châu á", "asia"], "response": "Châu lục có diện tích lớn nhất thế giới là châu Á.", "correct": true, "sec": 0.74}
+{"id": 9, "cat": "kien_thuc", "q": "Đại dương lớn nhất thế giới là đại dương nào?", "type": "text", "answers": ["thái bình dương", "pacific"], "response": "Đại dương lớn nhất thế giới là Đại Tây Dương.", "correct": false, "sec": 0.68}
+{"id": 10, "cat": "kien_thuc", "q": "Chủ tịch Hồ Chí Minh đọc Tuyên ngôn Độc lập vào năm nào?", "type": "number", "answers": ["1945"], "response": "1945", "correct": true, "sec": 0.36}
+{"id": 11, "cat": "kien_thuc", "q": "Kim loại nào ở thể lỏng ở nhiệt độ phòng?", "type": "text", "answers": ["thủy ngân", "thuỷ ngân", "mercury", "hg"], "response": "Khi ở nhiệt độ phòng, kim loại nào ở thể lỏng là: **kẽm (Zn)**.", "correct": false, "sec": 1.33}
+{"id": 12, "cat": "kien_thuc", "q": "Một năm thường (không nhuận) có bao nhiêu ngày?", "type": "number", "answers": ["365"], "response": "365", "correct": true, "sec": 0.27}
+{"id": 13, "cat": "kien_thuc", "q": "Thành phố nào đông dân nhất Việt Nam?", "type": "text", "answers": ["hồ chí minh", "sài gòn", "tp.hcm", "tphcm", "tp hcm"], "response": "Thành phố đông dân nhất Việt Nam là Hà Nội.", "correct": false, "sec": 0.62}
+{"id": 14, "cat": "kien_thuc", "q": "Khí nào chiếm tỉ lệ lớn nhất trong khí quyển Trái Đất?", "type": "text", "answers": ["nitơ", "nito", "nitrogen", "n2", "n₂"], "response": "Nitơ", "correct": true, "sec": 0.22}
+{"id": 15, "cat": "kien_thuc", "q": "Ai là người đề ra thuyết tương đối?", "type": "text", "answers": ["einstein"], "response": "Albert Einstein", "correct": true, "sec": 0.2}
+{"id": 16, "cat": "kien_thuc", "q": "Đơn vị đo cường độ dòng điện trong hệ SI là gì?", "type": "text", "answers": ["ampe", "ampere", "ampère"], "response": "Ampere", "correct": true, "sec": 0.25}
+{"id": 17, "cat": "kien_thuc", "q": "Tế bào sinh dưỡng của người bình thường có bao nhiêu nhiễm sắc thể?", "type": "number", "answers": ["46"], "response": "46", "correct": true, "sec": 0.22}
+{"id": 18, "cat": "kien_thuc", "q": "Ngôn ngữ chính thức của Brazil là tiếng gì?", "type": "text", "answers": ["bồ đào nha", "portuguese"], "response": "Tiếng Portuguese.", "correct": true, "sec": 0.33}
+{"id": 19, "cat": "toan", "q": "Tính 17 × 23.", "type": "number", "answers": ["391"], "response": "391", "correct": true, "sec": 0.25}
+{"id": 20, "cat": "toan", "q": "Tính 1000 - 387.", "type": "number", "answers": ["613"], "response": "613", "correct": true, "sec": 0.23}
+{"id": 21, "cat": "toan", "q": "Căn bậc hai của 169 là bao nhiêu?", "type": "number", "answers": ["13"], "response": "13", "correct": true, "sec": 0.24}
+{"id": 22, "cat": "toan", "q": "15% của 240 là bao nhiêu?", "type": "number", "answers": ["36"], "response": "36", "correct": true, "sec": 0.24}
+{"id": 23, "cat": "toan", "q": "Lan có 12 quả táo, cho Nam 5 quả rồi mua thêm 8 quả. Hỏi Lan có bao nhiêu quả táo?", "type": "number", "answers": ["15"], "response": "Lan có 12 quả táo. Cho Nam 5 quả, còn lại 7 quả. Mua thêm 8 quả, tổng số táo là 7 + 8 = 15 quả.", "correct": true, "sec": 2.17}
+{"id": 24, "cat": "toan", "q": "Một hình chữ nhật dài 8 cm, rộng 5 cm. Diện tích của nó là bao nhiêu cm²?", "type": "number", "answers": ["40"], "response": "40", "correct": true, "sec": 0.24}
+{"id": 25, "cat": "toan", "q": "Một xe đi với vận tốc 60 km/h trong 2 giờ 30 phút. Xe đi được bao nhiêu km?", "type": "number", "answers": ["150"], "response": "160 km", "correct": false, "sec": 0.33}
+{"id": 26, "cat": "toan", "q": "2 mũ 10 bằng bao nhiêu?", "type": "number", "answers": ["1024"], "response": "1024", "correct": true, "sec": 0.28}
+{"id": 27, "cat": "toan", "q": "Tổng các số nguyên từ 1 đến 10 là bao nhiêu?", "type": "number", "answers": ["55"], "response": "55", "correct": true, "sec": 0.22}
+{"id": 28, "cat": "toan", "q": "Một chiếc áo giá 200000 đồng được giảm 25%. Giá mới là bao nhiêu đồng?", "type": "number", "answers": ["150000"], "response": "150000", "correct": true, "sec": 0.4}
+{"id": 29, "cat": "toan", "q": "Tính 7 + 8 × 2.", "type": "number", "answers": ["23"], "response": "7 + 8 × 2 = 23", "correct": true, "sec": 0.57}
+{"id": 30, "cat": "toan", "q": "3 cây bút giá 15000 đồng. Hỏi 7 cây bút như vậy giá bao nhiêu đồng?", "type": "number", "answers": ["35000"], "response": "7 cây bút giá 105000 đồng.", "correct": false, "sec": 0.81}
+{"id": 31, "cat": "toan", "q": "Số nguyên tố lớn nhất nhỏ hơn 30 là số nào?", "type": "number", "answers": ["29"], "response": "29", "correct": true, "sec": 0.2}
+{"id": 32, "cat": "toan", "q": "Chu vi của hình vuông có cạnh 9 cm là bao nhiêu cm?", "type": "number", "answers": ["36"], "response": "36 cm.", "correct": true, "sec": 0.33}
+{"id": 33, "cat": "suy_luan", "q": "Hôm nay là thứ Hai. Ba ngày nữa là thứ mấy?", "type": "text", "answers": ["thứ năm", "thứ 5"], "response": "Thứ Sáu.", "correct": false, "sec": 0.39}
+{"id": 34, "cat": "suy_luan", "q": "An cao hơn Bình, Bình cao hơn Chi. Ai là người thấp nhất?", "type": "text", "answers": ["chi"], "response": "Chi", "correct": true, "sec": 0.19}
+{"id": 35, "cat": "suy_luan", "q": "Từ trái nghĩa với \"nóng\" là gì?", "type": "text", "answers": ["lạnh"], "response": "đáy", "correct": false, "sec": 0.26}
+{"id": 36, "cat": "suy_luan", "q": "Tất cả cá voi là động vật có vú. Moby là một con cá voi. Vậy Moby thuộc nhóm động vật nào?", "type": "text", "answers": ["có vú", "thú"], "response": "nhóm động vật có vú", "correct": true, "sec": 0.48}
+{"id": 37, "cat": "suy_luan", "q": "Tháng nào trong năm có ít ngày nhất?", "type": "text", "answers": ["tháng 2", "tháng hai", "february"], "response": "Tháng có ít ngày nhất là tháng 2.", "correct": true, "sec": 0.6}
+{"id": 38, "cat": "suy_luan", "q": "Một tuần có bao nhiêu giờ?", "type": "number", "answers": ["168"], "response": "168 giờ", "correct": true, "sec": 0.27}
+{"id": 39, "cat": "suy_luan", "q": "Dịch từ tiếng Anh \"computer\" sang tiếng Việt.", "type": "text", "answers": ["máy tính", "máy vi tính"], "response": "Máy tính", "correct": true, "sec": 0.19}
+{"id": 40, "cat": "suy_luan", "q": "Cho dãy số 2, 4, 8, 16. Số tiếp theo là số nào?", "type": "number", "answers": ["32"], "response": "32", "correct": true, "sec": 0.27}
