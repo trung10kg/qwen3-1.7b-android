@@ -6,11 +6,11 @@ Thiết bị đã thử: Samsung Galaxy A17 (Helio G99, 8 GB RAM, Android 16).
 
 ## Tải về
 
-Tất cả nằm ở trang [Releases v1.0](https://github.com/trung10kg/qwen3-1.7b-android/releases/tag/v1.0):
+APK mới nhất nằm ở [Releases v1.1](https://github.com/trung10kg/qwen3-1.7b-android/releases/tag/v1.1), file model nằm ở [Releases v1.0](https://github.com/trung10kg/qwen3-1.7b-android/releases/tag/v1.0):
 
 | File | Dung lượng | Dùng khi nào |
 |---|---|---|
-| [`QwenOffline-v1.0.apk`](https://github.com/trung10kg/qwen3-1.7b-android/releases/download/v1.0/QwenOffline-v1.0.apk) | 121 MiB | App chat |
+| [`QwenOffline-v1.1.apk`](https://github.com/trung10kg/qwen3-1.7b-android/releases/download/v1.1/QwenOffline-v1.1.apk) | 121 MiB | App chat, có chế độ làm slide |
 | [`Qwen3-1.7B-Q5_K_M-imat.gguf`](https://github.com/trung10kg/qwen3-1.7b-android/releases/download/v1.0/Qwen3-1.7B-Q5_K_M-imat.gguf) | 1404 MiB | **Khuyên dùng.** Gần bản gốc nhất trong các bản 4–5 bit |
 | [`Qwen3-1.7B-Q4_K_M-imat.gguf`](https://github.com/trung10kg/qwen3-1.7b-android/releases/download/v1.0/Qwen3-1.7B-Q4_K_M-imat.gguf) | 1223 MiB | Máy ít RAM hoặc ít bộ nhớ trống hơn |
 
@@ -24,8 +24,8 @@ Chỉ cần tải APK và **một** file model.
 
 ## Cách 1: chép APK và model sang điện thoại (không cần máy tính biết lập trình)
 
-1. **Chép file.** Cắm điện thoại vào máy tính bằng cáp USB, chọn chế độ *Truyền tệp* trên điện thoại. Chép `QwenOffline-v1.0.apk` và file `.gguf` vào thư mục `Download` của điện thoại. (Cũng có thể tải thẳng hai file trên điện thoại từ trang Releases.)
-2. **Cài APK.** Trên điện thoại, mở app *Tệp của bạn* (My Files), vào `Download`, chạm vào `QwenOffline-v1.0.apk`.
+1. **Chép file.** Cắm điện thoại vào máy tính bằng cáp USB, chọn chế độ *Truyền tệp* trên điện thoại. Chép `QwenOffline-v1.1.apk` và file `.gguf` vào thư mục `Download` của điện thoại. (Cũng có thể tải thẳng hai file trên điện thoại từ trang Releases.)
+2. **Cài APK.** Trên điện thoại, mở app *Tệp của bạn* (My Files), vào `Download`, chạm vào `QwenOffline-v1.1.apk`.
    - Nếu máy hỏi, cho phép app quản lý tệp *Cài đặt ứng dụng không rõ nguồn gốc*.
    - Google Play Protect có thể cảnh báo vì app không qua Play Store. Chọn *Thêm chi tiết* rồi *Vẫn cài đặt*.
 3. **Nạp model.** Mở app **Qwen Offline**, bấm **Chọn model**, chọn file `.gguf` trong `Download`. App hiện "Đang chép model… x%", rồi "Đang nạp model…". Khi thanh trên cùng hiện tên model kèm "· offline" là xong.
@@ -36,7 +36,7 @@ Chỉ cần tải APK và **một** file model.
 Bật *Gỡ lỗi USB* trong *Tùy chọn nhà phát triển*, cắm cáp, rồi chạy:
 
 ```bash
-adb install -r QwenOffline-v1.0.apk
+adb install -r QwenOffline-v1.1.apk
 adb push Qwen3-1.7B-Q5_K_M-imat.gguf /sdcard/Download/
 ```
 
@@ -48,6 +48,18 @@ Sau đó làm tiếp bước 3 ở trên.
 - **Chế độ suy nghĩ.** Nút **Suy nghĩ** bật chế độ thinking của Qwen3: model suy luận trước rồi mới trả lời. Phần suy luận hiện trong khối thu gọn "Đã suy nghĩ", chạm để xem. Tắt đi để trả lời nhanh hơn.
 - Trong lúc model đang viết, nút gửi chuyển thành **Dừng**. Biểu tượng ở góc trên mở **cuộc trò chuyện mới**. Mỗi câu trả lời có nút **Sao chép**.
 - **Thử offline:** bật chế độ máy bay, app vẫn trả lời bình thường.
+
+### Làm slide từ nội dung có sẵn (từ v1.1)
+
+1. Bấm nút **Slide** cạnh nút **Suy nghĩ**, rồi dán nội dung cần trình bày (kế hoạch, báo cáo, ghi chú...). Muốn cố định số slide thì ghi thêm, ví dụ "Làm 5 slide.".
+2. App gói nội dung vào một prompt cố định, yêu cầu model chỉ dùng thông tin có sẵn và giữ nguyên số liệu. Kết quả hiện thành các thẻ slide.
+3. Con số nào trên slide không có trong nội dung gốc sẽ được tô vàng để bạn soát lại.
+4. Bấm **Xuất PPTX**: file được lưu vào `Download/QwenSlides/`, mở được bằng PowerPoint, Google Slides hay WPS.
+
+Lưu ý:
+- Chế độ Slide luôn tắt Suy nghĩ. Khi thử, bật Suy nghĩ chậm hơn 2–4 lần mà vẫn bịa số liệu.
+- Model vẫn có thể hiểu sai ý mà không đổi con số, ví dụ ghi "3 ngày/tháng" thay vì "3 ngày mỗi tuần". Hãy đọc lại slide trước khi dùng.
+- Model xuất markdown (`#`, `##`, `-`) thay vì JSON. Khi thử, model 1.7B chỉ viết JSON lồng nhau hợp lệ 3/8 lần, còn markdown đọc được 8/8 lần.
 
 ## Các bản lượng tử hóa đã so sánh
 
